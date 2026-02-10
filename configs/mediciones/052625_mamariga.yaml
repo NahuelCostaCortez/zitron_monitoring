@@ -1,0 +1,27 @@
+root_path: "data/mediciones/052625_mamariga/"
+
+vibraciones:
+  path: "raw/"
+  datos: Liaision data 0526.xlsx
+  espectros: Espectros pruebas Liaison.xlsx
+  muestreo: 10
+  remuestreo: 10
+  rangos:
+    D: [1000, 6000]
+    A: [3000, 6000]
+  analisis:
+    dos_ventiladores:
+      - rango: D
+        ventiladores: ["1D", "2D"]
+        anemometros: ["2D", "3D"]
+    cuatro_ventiladores:
+      - rango: A
+        ventiladores: ["1A", "2A", "3A", "4A"]
+        anemometros: ["2A", "3A"]
+
+sonido:
+
+gases:
+
+comentarios:
+  file: "comentarios.txt"

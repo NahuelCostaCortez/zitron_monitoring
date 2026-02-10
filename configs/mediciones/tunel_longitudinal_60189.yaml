@@ -1,0 +1,60 @@
+name: "tunel_longitudinal_60189"
+root_path: "data/mediciones/tunel_longitudinal_60189/"
+
+vibraciones:
+
+sonido:
+  path: "raw/Datos_ruido/datos_ruido/"
+  localizaciones:
+    - "datos_brutos"
+  dispositivos:
+    - "sonometro"
+    - "zmicro"
+  interaction:
+    raw_dir: "raw/Datos_ruido/datos_ruido/datos_brutos"
+    processed_dir: "sonido"
+    rpm: 2840
+    blades: 6
+    speeds: [50, 75, 100]
+    directions: ["directo", "inverso"]
+    configs: ["1vent", "2vent", "2ventalej", "4vent"]
+    measurement_glob: "*.csv"
+    ambient_filename: "ambiente.csv"
+    harmonic_orders: 4
+    tonal_tolerance_hz: 10
+    tonal_prominence_db: 3
+    tonal_distance_bins: 5
+    delta_band_threshold: 2.0
+
+timestamps: {}
+
+mapeado:
+  '1vent 50% directo': '1vent_50_directo'
+  '1vent 50% inverso': '1vent_50_inverso'
+  '1vent 75% directo': '1vent_75_directo'
+  '1vent 75% inverso': '1vent_75_inverso'
+  '1vent 100% directo': '1vent_100_directo'
+  '1vent 100% inverso': '1vent_100_inverso'
+  '2vent 50% directo': '2vent_50_directo'
+  '2vent 50% inverso': '2vent_50_inverso'
+  '2vent 75% directo': '2vent_75_directo'
+  '2vent 75% inverso': '2vent_75_inverso'
+  '2vent 100% directo': '2vent_100_directo'
+  '2vent 100% inverso': '2vent_100_inverso'
+  '2ventalej 50% directo': '2ventalej_50_directo'
+  '2ventalej 50% inverso': '2ventalej_50_inverso'
+  '2ventalej 75% directo': '2ventalej_75_directo'
+  '2ventalej 75% inverso': '2ventalej_75_inverso'
+  '2ventalej 100% directo': '2ventalej_100_directo'
+  '2ventalej 100% inverso': '2ventalej_100_inverso'
+  '4vent 50% directo': '4vent_50_directo'
+  '4vent 50% inverso': '4vent_50_inverso'
+  '4vent 75% directo': '4vent_75_directo'
+  '4vent 75% inverso': '4vent_75_inverso'
+  '4vent 100% directo': '4vent_100_directo'
+  '4vent 100% inverso': '4vent_100_inverso'
+
+gases:
+
+comentarios:
+  file: "comentarios.txt"

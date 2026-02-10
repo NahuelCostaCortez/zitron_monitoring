@@ -1,0 +1,55 @@
+root_path: "data/gemelos/700_inox/"
+
+timestamps:
+  fuera:
+    Inverso 100%: "54:56-56:12"
+    Inverso 90%: "52:25-54:51"
+    Inverso 80%: "48:48-52:11"
+    Inverso 70%: "45:50-48:00"
+    Inverso 60%: "44:22-45:39"
+    Inverso 50%: "38:36-42:00"
+    Inverso 40%: "35:40-38:20"
+    Inverso 20%: "32:23-35:15"
+    Directo 20%: "4:37-9:57"
+    Directo 40%: "10:10-13:07"
+    Directo 50%: "13:23-15:57"
+    Directo 60%: "16:12-18:50"
+    Directo 70%: "19:12-22:30"
+    Directo 80%: "22:36-25:23"
+    Directo 90%: "25:36-28:09"
+    Directo 100%: "28:20-31:41"
+
+mapeado:
+  Inverso 100%: inverso_100
+  Inverso 90%: inverso_90
+  Inverso 80%: inverso_80
+  Inverso 70%: inverso_70
+  Inverso 60%: inverso_60
+  Inverso 50%: inverso_50
+  Inverso 40%: inverso_40
+  Inverso 20%: inverso_20
+  Directo 20%: directo_20
+  Directo 40%: directo_40
+  Directo 50%: directo_50
+  Directo 60%: directo_60
+  Directo 70%: directo_70
+  Directo 80%: directo_80
+  Directo 90%: directo_90
+  Directo 100%: directo_100
+
+vibraciones:
+  path: "raw/datos_vibraciones/"
+  path_variador: "raw/datos_variador/"
+
+sonido:
+  path: "raw/datos_ruido/datos_brutos/"
+  dispositivos:
+    - sonometro
+    - zmicro
+  localizaciones:
+    - fuera
+
+gases:
+
+comentarios:
+  file: "comentarios.txt"

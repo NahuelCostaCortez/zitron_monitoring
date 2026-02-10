@@ -1,0 +1,26 @@
+root_path: "data/mediciones/122424/"
+
+vibraciones:
+  path: "raw/"
+  datos: Liaision data 1224.xlsx
+  espectros: 
+  muestreo: 10
+  remuestreo: 10
+  rangos:
+    D: [8000, 9000]
+    A: [9000, 10000]
+  analisis:
+    dos_ventiladores:
+      - rango: D
+        ventiladores: ["1D", "2D"]
+        anemometros: ["2D", "3D"]
+    cuatro_ventiladores:
+      - rango: A
+        ventiladores: ["1A", "2A", "3A", "4A"]
+        anemometros: ["2A", "3A"]
+
+sonido:
+
+gases:
+
+comentarios:

@@ -1,0 +1,8 @@
+data/*
+env/*
+__pycache__/*
+.github/*
+.DS_Store
+.pytest_cache/*
+*.pyc
+zitron_monitoring/__pycache__/*

@@ -1,0 +1,38 @@
+root_path: "data/gemelos/bombeo/"
+
+timestamps:
+  plataforma:
+    Punto 1 - estable: "3:00-05:34"
+    Punto 2 - desprendimiento: "5:35-06:59"
+    Punto 3 - limite: "7:00-08:39"
+    Punto 4 - normal: "08:40-10:09"
+    Punto 5 - alto: "10:10-12:00"
+  suelo:
+    Punto 1 - estable: "1:45-05:59"
+    Punto 2 - desprendimiento: "6:00-07:29"
+    Punto 3 - limite: "7:30-08:54"
+    Punto 4 - normal: "08:55-10:09"
+    Punto 5 - alto: "10:10-12:00"
+
+mapeado:
+  Punto 1 - estable: estable
+  Punto 2 - desprendimiento: desprendimiento
+  Punto 3 - limite: limite
+  Punto 4 - normal: normal
+  Punto 5 - alto: alto
+
+vibraciones:
+
+sonido:
+  path: "raw/datos_ruido/datos_brutos/"
+  dispositivos:
+    - sonometro
+    - zmicro
+  localizaciones:
+    - suelo
+    - plataforma
+
+gases:
+
+comentarios:
+  file: "comentarios.txt"
